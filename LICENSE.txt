@@ -1,0 +1,6 @@
+GoblinFrames — documentation repository
+Copyright (c) 2026 Alex. All rights reserved.
+
+This repository does not grant a license to the addon's original source code or artwork. Third-party materials remain subject to their own terms.
+
+World of Warcraft and related marks and assets belong to their respective rights holders. GoblinFrames is an unofficial addon and is not affiliated with or endorsed by Blizzard Entertainment.
